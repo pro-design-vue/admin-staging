@@ -1,1 +1,0 @@
-import{cr as e}from"./styles-CYtA_c7Z.js";import{n as t,t as n}from"./Col-CndULCi2.js";var r=e(n),i=e(t);export{r as n,i as t};

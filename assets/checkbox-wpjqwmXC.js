@@ -1,1 +1,0 @@
-import{n as e,t}from"./Group-CxtXC3N7.js";e.Group=t,e.install=function(n){return n.component(e.name,e),n.component(t.name,t),n};var n=e;export{n as t};
