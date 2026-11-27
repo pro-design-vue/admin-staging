@@ -1,0 +1,1 @@
+import{Mn as e,gr as t,pn as n,rn as r}from"./index-DmQ-T2dE.js";import{t as i}from"./common-CvzCA0FC.js";import{W as a}from"./styles-CYtA_c7Z.js";var o=n({__name:`forbidden`,setup(n){let o=a(),s=()=>{o.push(`/`)};return(n,a)=>(e(),r(t(i),{status:`403`,onBack:s}))}});export{o as default};
